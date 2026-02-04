@@ -1,0 +1,48 @@
+17:23:45.154 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+17:23:45.170 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection Parsing relationship: /_rels/.rels
+17:23:45.207 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection Parsing relationship: /xl/_rels/workbook.xml.rels
+17:23:45.208 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+17:23:45.210 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection Parsing relationship: /_rels/.rels
+17:23:45.247 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection Parsing relationship: /xl/_rels/workbook.xml.rels
+17:23:45.249 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+17:23:45.251 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection Parsing relationship: /_rels/.rels
+17:23:45.283 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection Parsing relationship: /xl/_rels/workbook.xml.rels
+17:23:45.285 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+17:23:45.286 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection Parsing relationship: /_rels/.rels
+17:23:45.321 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection Parsing relationship: /xl/_rels/workbook.xml.rels
+17:23:45.322 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+17:23:45.323 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection Parsing relationship: /_rels/.rels
+17:23:45.360 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection Parsing relationship: /xl/_rels/workbook.xml.rels
+17:23:45.362 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+17:23:45.363 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection Parsing relationship: /_rels/.rels
+17:23:45.402 [main] INFO  testCase.TC003_LoginDDT ****** Starting TC003_LoginDDT ******
+17:24:01.183 [main] INFO  testCase.TC003_LoginDDT ****** Starting TC003_LoginDDT ******
+17:24:15.647 [main] INFO  testCase.TC003_LoginDDT ****** Finished TC003_LoginDDT ******
+17:24:15.654 [main] INFO  testCase.TC003_LoginDDT ****** Starting TC003_LoginDDT ******
+17:24:30.723 [main] INFO  testCase.TC003_LoginDDT ****** Finished TC003_LoginDDT ******
+17:24:30.733 [main] INFO  testCase.TC003_LoginDDT ****** Starting TC003_LoginDDT ******
+17:24:45.222 [main] INFO  testCase.TC003_LoginDDT ****** Finished TC003_LoginDDT ******
+17:24:45.235 [main] INFO  testCase.TC003_LoginDDT ****** Starting TC003_LoginDDT ******
+17:25:00.312 [main] INFO  testCase.TC003_LoginDDT ****** Finished TC003_LoginDDT ******
+17:25:00.319 [main] INFO  testCase.TC003_LoginDDT ****** Starting TC003_LoginDDT ******
+17:25:14.784 [main] INFO  testCase.TC003_LoginDDT ****** Finished TC003_LoginDDT ******
+17:25:26.673 [main] INFO  testCase.TC001_AccountRegistration  **** Starting TC001_AccountRegistration test ******
+17:25:26.836 [main] INFO  testCase.TC001_AccountRegistration Clicking myaccount link...
+17:25:28.604 [main] INFO  testCase.TC001_AccountRegistration Clicking register link...
+17:25:28.606 [main] INFO  testCase.TC001_AccountRegistration Entering registration details ...
+17:25:29.640 [main] INFO  testCase.TC001_AccountRegistration Validating confirmation msg...
+17:25:30.986 [main] INFO  testCase.TC001_AccountRegistration  ****** Ending TC001_AccountRegistration test ******
+17:25:43.978 [main] INFO  testCase.TC_002_LoginTest ***** Start TC-002_Login *****
+17:25:48.470 [main] INFO  testCase.TC_002_LoginTest ***** Finished TC_002_Login ******
+18:39:55.213 [main] DEBUG org.testng.TestNG suiteXmlPath: "C:\Users\user\Documents\SeleniumWebDriverMaven\Opencart121\grid-docker.xml"
+18:39:56.107 [main] INFO  org.testng.internal.Utils [TestNG] Running:
+  C:\Users\user\Documents\SeleniumWebDriverMaven\Opencart121\grid-docker.xml
+
+18:40:21.649 [main] INFO  testCase.TC001_AccountRegistration  **** Starting TC001_AccountRegistration test ******
+18:40:22.053 [main] INFO  testCase.TC001_AccountRegistration Clicking myaccount link...
+18:40:26.441 [main] INFO  testCase.TC001_AccountRegistration Clicking register link...
+18:40:26.447 [main] INFO  testCase.TC001_AccountRegistration Entering registration details ...
+18:40:32.404 [main] INFO  testCase.TC001_AccountRegistration Validating confirmation msg...
+18:40:32.509 [main] INFO  testCase.TC001_AccountRegistration  ****** Ending TC001_AccountRegistration test ******
+18:41:00.532 [main] INFO  testCase.TC_002_LoginTest ***** Start TC-002_Login *****
+18:41:05.665 [main] INFO  testCase.TC_002_LoginTest ***** Finished TC_002_Login ******

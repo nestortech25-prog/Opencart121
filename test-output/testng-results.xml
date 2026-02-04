@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="4" passed="4" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-02-03T19:14:09 WAT" name="Master Suite" finished-at="2026-02-03T19:15:15 WAT" duration-ms="65492">
+    <groups>
+      <group name="Master">
+        <method signature="TC001_AccountRegistration.verify_account_registration()[pri:0, instance:testCase.TC001_AccountRegistration@5143c662]" name="verify_account_registration" class="testCase.TC001_AccountRegistration"/>
+        <method signature="TC_002_LoginTest.verify_login()[pri:0, instance:testCase.TC_002_LoginTest@294a6b8e]" name="verify_login" class="testCase.TC_002_LoginTest"/>
+        <method signature="TC001_AccountRegistration.verify_account_registration()[pri:0, instance:testCase.TC001_AccountRegistration@22bac7bc]" name="verify_account_registration" class="testCase.TC001_AccountRegistration"/>
+        <method signature="TC_002_LoginTest.verify_login()[pri:0, instance:testCase.TC_002_LoginTest@63798ca7]" name="verify_login" class="testCase.TC_002_LoginTest"/>
+      </group> <!-- Master -->
+      <group name="Sanity">
+        <method signature="TC_002_LoginTest.verify_login()[pri:0, instance:testCase.TC_002_LoginTest@294a6b8e]" name="verify_login" class="testCase.TC_002_LoginTest"/>
+        <method signature="TC_002_LoginTest.verify_login()[pri:0, instance:testCase.TC_002_LoginTest@63798ca7]" name="verify_login" class="testCase.TC_002_LoginTest"/>
+      </group> <!-- Sanity -->
+      <group name="Regression">
+        <method signature="TC001_AccountRegistration.verify_account_registration()[pri:0, instance:testCase.TC001_AccountRegistration@5143c662]" name="verify_account_registration" class="testCase.TC001_AccountRegistration"/>
+        <method signature="TC001_AccountRegistration.verify_account_registration()[pri:0, instance:testCase.TC001_AccountRegistration@22bac7bc]" name="verify_account_registration" class="testCase.TC001_AccountRegistration"/>
+      </group> <!-- Regression -->
+    </groups>
+    <test started-at="2026-02-03T19:14:09 WAT" name="Linux-chrome" finished-at="2026-02-03T19:14:44 WAT" duration-ms="34948">
+      <class name="testCase.TC001_AccountRegistration">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:testCase.TC001_AccountRegistration@5143c662]" started-at="2026-02-03T19:14:10 WAT" name="setup" finished-at="2026-02-03T19:14:22 WAT" duration-ms="11950" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[linux]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verify_account_registration()[pri:0, instance:testCase.TC001_AccountRegistration@5143c662]" started-at="2026-02-03T19:14:22 WAT" name="verify_account_registration" finished-at="2026-02-03T19:14:27 WAT" duration-ms="5277" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verify_account_registration -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCase.TC001_AccountRegistration@5143c662]" started-at="2026-02-03T19:14:27 WAT" name="tearDown" finished-at="2026-02-03T19:14:27 WAT" duration-ms="113" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testCase.TC001_AccountRegistration -->
+      <class name="testCase.TC_002_LoginTest">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:testCase.TC_002_LoginTest@294a6b8e]" started-at="2026-02-03T19:14:27 WAT" name="setup" finished-at="2026-02-03T19:14:41 WAT" duration-ms="14004" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[linux]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verify_login()[pri:0, instance:testCase.TC_002_LoginTest@294a6b8e]" started-at="2026-02-03T19:14:41 WAT" name="verify_login" finished-at="2026-02-03T19:14:44 WAT" duration-ms="2854" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verify_login -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCase.TC_002_LoginTest@294a6b8e]" started-at="2026-02-03T19:14:44 WAT" name="tearDown" finished-at="2026-02-03T19:14:44 WAT" duration-ms="106" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testCase.TC_002_LoginTest -->
+    </test> <!-- Linux-chrome -->
+    <test started-at="2026-02-03T19:14:46 WAT" name="Linux-firefox" finished-at="2026-02-03T19:15:15 WAT" duration-ms="29029">
+      <class name="testCase.TC001_AccountRegistration">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:testCase.TC001_AccountRegistration@22bac7bc]" started-at="2026-02-03T19:14:46 WAT" name="setup" finished-at="2026-02-03T19:14:55 WAT" duration-ms="9827" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[linux]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[firefox]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verify_account_registration()[pri:0, instance:testCase.TC001_AccountRegistration@22bac7bc]" started-at="2026-02-03T19:14:55 WAT" name="verify_account_registration" finished-at="2026-02-03T19:15:00 WAT" duration-ms="4537" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verify_account_registration -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCase.TC001_AccountRegistration@22bac7bc]" started-at="2026-02-03T19:15:00 WAT" name="tearDown" finished-at="2026-02-03T19:15:01 WAT" duration-ms="1371" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testCase.TC001_AccountRegistration -->
+      <class name="testCase.TC_002_LoginTest">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:testCase.TC_002_LoginTest@63798ca7]" started-at="2026-02-03T19:15:01 WAT" name="setup" finished-at="2026-02-03T19:15:10 WAT" duration-ms="8762" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[linux]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[firefox]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verify_login()[pri:0, instance:testCase.TC_002_LoginTest@63798ca7]" started-at="2026-02-03T19:15:10 WAT" name="verify_login" finished-at="2026-02-03T19:15:13 WAT" duration-ms="3358" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verify_login -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCase.TC_002_LoginTest@63798ca7]" started-at="2026-02-03T19:15:13 WAT" name="tearDown" finished-at="2026-02-03T19:15:15 WAT" duration-ms="1157" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testCase.TC_002_LoginTest -->
+    </test> <!-- Linux-firefox -->
+  </suite> <!-- Master Suite -->
+</testng-results>

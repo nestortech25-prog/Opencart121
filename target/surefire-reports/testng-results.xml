@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="2" passed="2" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-02-04T11:55:52 WAT" name="Master Suite" finished-at="2026-02-04T11:56:16 WAT" duration-ms="24295">
+    <groups>
+      <group name="Master">
+        <method signature="TC001_AccountRegistration.verify_account_registration()[pri:0, instance:testCase.TC001_AccountRegistration@2fd953a6]" name="verify_account_registration" class="testCase.TC001_AccountRegistration"/>
+        <method signature="TC_002_LoginTest.verify_login()[pri:0, instance:testCase.TC_002_LoginTest@61fe30]" name="verify_login" class="testCase.TC_002_LoginTest"/>
+      </group> <!-- Master -->
+      <group name="Sanity">
+        <method signature="TC_002_LoginTest.verify_login()[pri:0, instance:testCase.TC_002_LoginTest@61fe30]" name="verify_login" class="testCase.TC_002_LoginTest"/>
+      </group> <!-- Sanity -->
+      <group name="Regression">
+        <method signature="TC001_AccountRegistration.verify_account_registration()[pri:0, instance:testCase.TC001_AccountRegistration@2fd953a6]" name="verify_account_registration" class="testCase.TC001_AccountRegistration"/>
+      </group> <!-- Regression -->
+    </groups>
+    <test started-at="2026-02-04T11:55:52 WAT" name="Test" finished-at="2026-02-04T11:56:16 WAT" duration-ms="24295">
+      <class name="testCase.TC001_AccountRegistration">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:testCase.TC001_AccountRegistration@2fd953a6]" started-at="2026-02-04T11:55:52 WAT" name="setup" finished-at="2026-02-04T11:56:00 WAT" duration-ms="8360" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Windows]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verify_account_registration()[pri:0, instance:testCase.TC001_AccountRegistration@2fd953a6]" started-at="2026-02-04T11:56:00 WAT" name="verify_account_registration" finished-at="2026-02-04T11:56:06 WAT" duration-ms="5070" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verify_account_registration -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCase.TC001_AccountRegistration@2fd953a6]" started-at="2026-02-04T11:56:06 WAT" name="tearDown" finished-at="2026-02-04T11:56:06 WAT" duration-ms="338" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testCase.TC001_AccountRegistration -->
+      <class name="testCase.TC_002_LoginTest">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:testCase.TC_002_LoginTest@61fe30]" started-at="2026-02-04T11:56:06 WAT" name="setup" finished-at="2026-02-04T11:56:13 WAT" duration-ms="7103" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Windows]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verify_login()[pri:0, instance:testCase.TC_002_LoginTest@61fe30]" started-at="2026-02-04T11:56:13 WAT" name="verify_login" finished-at="2026-02-04T11:56:16 WAT" duration-ms="2820" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verify_login -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCase.TC_002_LoginTest@61fe30]" started-at="2026-02-04T11:56:16 WAT" name="tearDown" finished-at="2026-02-04T11:56:16 WAT" duration-ms="238" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testCase.TC_002_LoginTest -->
+    </test> <!-- Test -->
+  </suite> <!-- Master Suite -->
+</testng-results>
